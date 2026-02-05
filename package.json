@@ -1,0 +1,13 @@
+{
+  "name": "usdc-team-payment",
+  "version": "1.0.0",
+  "description": "Multi-Agent Team Payment Coordination for USDC Hackathon",
+  "main": "src/coordinator.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["usdc", "agent", "payment", "coordination"],
+  "author": "AilinBot",
+  "license": "MIT"
+}
